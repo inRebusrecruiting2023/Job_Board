@@ -10,8 +10,6 @@
 
 # 🧙‍♂️ Join inRebus Technologies | IT Careers & Digital Learning🧙‍♂️ 💻
 
-Welcome to our tech opportunities board! I’m **Giorgio**, Full Stack & Social Media Recruiter at **inRebus Technologies** (FOS Group). I focus on connecting people, technology, and ideas to drive both digital and human growth.
-
 ---
 
 <div align="center">
