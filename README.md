@@ -35,24 +35,7 @@
     </a>
   </p>
 </div>
-## 🔮 Let's Connect!🔮
-Are you a tech professional, a digital learning creative, or simply a "proud nerd" looking to exchange ideas?
 
-<p align="center">
-  <a href="mailto:giorgio.antonelli@inrebus.it" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/giorgio-antonelli-1b9152245/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  <a href="https://www.instagram.com/giorgio.antonelli2026/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://wa.me/3443428074" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
-  <a href="https://t.me/+393443428074?text=Ciao%20Giorgio%20ti%20contatto%20da%20GitHub" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-26A8EA?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-</p>
 
 ## 🎯 About Us
 <div align="center">
